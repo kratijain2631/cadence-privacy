@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadence Privacy Policy</title><style>body{margin:0;background:#fffaf7;color:#29232d;font:17px/1.7 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:48px 24px 80px}h1{font-size:2.3rem;line-height:1.2}h2{margin-top:2rem;font-size:1.35rem}li{margin:.6rem 0}a{color:#673a65}</style></head><body><main>
 <h1>Cadence privacy policy</h1>
-<p><em>Effective: 17 November 2026</em></p>
+<p><em>Effective: 15 December 2026</em></p>
 <p>Cadence ("the app", "we") is operated by Krati Jain. This policy explains what the app collects, why, who it's shared with, and the choices you have. Questions or requests: <strong><!-- SUPPORT_EMAIL -->shaandave64@gmail.com<!-- /SUPPORT_EMAIL --></strong>.</p>
 <h2>What we collect</h2>
 <ul>
@@ -11,7 +11,7 @@
 </li>
 <li><strong>Account information.</strong> If you use Sign in with Apple, we receive an Apple account identifier, and your name and email if you choose to share them. If you add a phone number or email in Settings, we store it and send a verification code to confirm it.
 </li>
-<li><strong>Profile and social content.</strong> Your alias, posts, comments, reactions, boops, friend requests and friends.
+<li><strong>Profile and social content.</strong> We store your display name, alias, bio, posts, comments, reactions, boops, friend requests and friends. If you upload a profile picture, we store it in Supabase and display it with your profile and activity.
 </li>
 <li><strong>Contacts (optional).</strong> If you allow access, the app checks your contacts on your device to suggest friends. When you look up a full email address or phone number, the app sends a scrambled (hashed) version, not the address itself, to find a matching account. Others can find you this way only if you turn on "Let contacts find me".
 </li>
@@ -19,13 +19,15 @@
 </li>
 <li><strong>Device data.</strong> A push-notification token, if you allow notifications, and basic technical information needed to run the app.
 </li>
-<li><strong>Your AI choices.</strong> Whether you allowed AI-written tips and the AI photo style, and when.
+<li><strong>How you use the app.</strong> In versions with “Share app usage,” this setting is on by default. We record which main screens you open, when and for how long, selected feature use, taps on notifications from friends, startup and sync times, your app and iOS versions, and brief crash and error reports. We link these records to your account and a visit ID in Supabase. We use them to understand app use and fix problems. Usage reports exclude your cycle details, what you write and visits to period logging or cycle detail screens. If one of those screens crashes, the crash record can include which part of the app failed. We also count accounts, friend connections and social actions, such as posts and reactions, to understand how people use the app. Turning off Share app usage in Settings deletes this record and stops new ones. Deleting your account deletes it too.
+</li>
+<li><strong>Your AI choices.</strong> We record your choices about AI-written tips and when you made them. We also keep any previous choices about AI photo styling.
 </li>
 <li><strong>Date of birth.</strong> We ask for it once after you sign in, to check this app is right for you (it's for people 16 and over) and to wish you a happy birthday. Only you can see it. It isn't shared with friends or sent to OpenAI.
 </li>
 </ul>
 <h2>How we use it</h2>
-<p>To show your cycle insights, connect you with friends you approve, send notifications you've allowed, review reports and keep the community safe, and secure your account. We don't sell your data, use it for advertising, or share Apple Health data for advertising or data mining. Cycle details go to an AI service only to write tips for you, and only with your permission.</p>
+<p>To show your cycle insights, connect you with friends you approve, send notifications you've allowed, review reports and keep the community safe, secure your account, and see what's working and what's broken so we can improve the app. We don't sell your data, use it for advertising, or share Apple Health data for advertising or data mining. Cycle details go to an AI service only to write tips for you, and only with your permission.</p>
 <h2>Who we share it with</h2>
 <ul>
 <li><strong>Friends you approve</strong>, and only what you've chosen to share.
@@ -40,7 +42,7 @@
 </li>
 <li>Resend: sending email, including verification codes and reports to our reviewer.
 </li>
-<li>OpenAI, only if you allow it: for AI-written tips, the name of your current cycle phase, and for suggestions with a friend (only if you both allowed it) both of your phases and how in sync you are; for the AI photo style, your profile photo. We never send your name, email or account details with them, and OpenAI doesn't use what we send through its API to train its models.
+<li>OpenAI, only if you allow it: for AI-written tips, the name of your current cycle phase, and for suggestions with a friend (only if you both allowed it) both of your phases and how in sync you are. The launch version does not send profile pictures to OpenAI. Older TestFlight versions with AI photo styling send your picture to OpenAI only if you allow styling. We never send your name, email or account details with them, and OpenAI doesn't use what we send through its API to train its models.
 </li>
 </ul></li>
 <li><strong>When required</strong>: to comply with the law, or to protect people's safety and the app.
@@ -54,7 +56,9 @@
 </li>
 <li>Block people from their profile or from a post or comment; manage blocks in Settings → Blocked people.
 </li>
-<li>Turn AI-written tips and the AI photo style on or off in Settings → Privacy and permissions. If you say no, you still get our standard tips and your photo is used as it is.
+<li>Turn AI-written tips on or off in Settings → Privacy and permissions. If you turn them off, you still get our standard tips. Older TestFlight versions with AI photo styling also have a separate switch there.
+</li>
+<li>Turn off "Share app usage" in Settings → Privacy and permissions. We stop recording how you use the app and delete what was recorded.
 </li>
 <li>Delete your account in Settings → Delete account. This permanently removes your account and the data linked to it.
 </li>
@@ -64,7 +68,7 @@
 <h2>Keeping your data safe</h2>
 <p>Data is encrypted in transit and stored with Supabase, where access rules let each person see only their own data and what friends have chosen to share with them.</p>
 <h2>How long we keep it</h2>
-<p>While your account is active. When you delete your account, its data is removed. Reports about other people's content may be kept for as long as needed to keep the community safe.</p>
+<p>While your account is active. When you delete your account, its data is removed. We delete individual usage records after 180 days. We keep weekly totals that don't identify anyone. Reports about other people's content may be kept for as long as needed to keep the community safe.</p>
 <h2>Children</h2>
 <p>This app is for people 16 and over. If someone enters a date of birth under 16, we don't save it and they can't use the app. If we learn that an account belongs to someone under 16, we delete it. If you think a child is using this app, email <!-- SUPPORT_EMAIL -->shaandave64@gmail.com<!-- /SUPPORT_EMAIL -->.</p>
 <h2>Health information</h2>
