@@ -13,7 +13,7 @@
 </li>
 <li><strong>Profile and social content.</strong> We store your display name, alias, bio, posts, comments, reactions, boops, friend requests and friends. If you upload a profile picture, we store it in Supabase and display it with your profile and activity.
 </li>
-<li><strong>Contacts (optional).</strong> If you allow access, the app checks your contacts on your device to suggest friends. When you look up a full email address or phone number, the app sends a scrambled (hashed) version, not the address itself, to find a matching account. Others can find you this way only if you turn on "Let contacts find me".
+<li><strong>Contacts (optional).</strong> If you allow access, the app sends scrambled (hashed) versions of the email addresses and phone numbers in your contacts to our server to find people who already use the app. Contact names stay on your device. When you look up an email address or phone number directly, the app also sends a hashed version. We don’t save the hashes you submit for matching. To limit excessive searches, we keep a count of how many addresses and numbers your account checks and when the counting period began. Others can find you this way only if you turn on "Let contacts find me".
 </li>
 <li><strong>Reports and blocks.</strong> If you report something, we keep your report, the reason, any note you add and a copy of what you reported. We keep a list of the people you block.
 </li>
