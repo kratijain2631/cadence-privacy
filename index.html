@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadence Privacy Policy</title><style>body{margin:0;background:#fffaf7;color:#29232d;font:17px/1.7 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:48px 24px 80px}h1{font-size:2.3rem;line-height:1.2}h2{margin-top:2rem;font-size:1.35rem}li{margin:.6rem 0}a{color:#673a65}</style></head><body><main>
 <h1>Cadence privacy policy</h1>
-<p><em>Effective: 15 December 2026</em></p>
+<p><em>Effective: 16 December 2026</em></p>
 <p>Cadence ("the app", "we") is operated by Krati Jain. This policy explains what the app collects, why, who it's shared with, and the choices you have. Questions or requests: <strong><!-- SUPPORT_EMAIL -->shaandave64@gmail.com<!-- /SUPPORT_EMAIL --></strong>.</p>
 <h2>What we collect</h2>
 <ul>
-<li><strong>Health and cycle data.</strong> With your permission, the app reads menstrual-cycle data from Apple Health, such as period days and flow. The app never writes to Apple Health. To show you insights and to share with friends you choose, the app stores a summary of this data (period dates and the phases worked out from them) on our servers. You can turn sharing off in Settings, and revoke Health access at any time in the Health app.
+<li><strong>Health and cycle data.</strong> With your permission, the app reads menstrual flow, ovulation test results, progesterone test results, cervical mucus quality and basal body temperature from Apple Health. It uses those four additional signals on your device to estimate your cycle phase. The current version syncs period dates, flow and cycle estimates to your account. The raw test results, mucus readings and temperatures stay on your device. The app never writes to Apple Health. Approved friends can see period dates and estimated phases even when automatic feed posts are off. You can remove a friend from your Circle or use Settings to change your post preferences or erase synced cycle data. You can revoke Health access in Apple Health.
 </li>
 <li><strong>Period days you log in the app.</strong> If you log your period in the app instead of (or as well as) Apple Health, we store those days and any flow you choose. Only you can see them; friends see the same cycle summary as for Health data. Erasing your cycle data in Settings deletes them.
 </li>
 <li><strong>Account information.</strong> If you use Sign in with Apple, we receive an Apple account identifier, and your name and email if you choose to share them. If you add a phone number or email in Settings, we store it and send a verification code to confirm it.
 </li>
-<li><strong>Profile and social content.</strong> We store your display name, alias, bio, posts, comments, reactions, boops, friend requests and friends. If you upload a profile picture, we store it in Supabase and display it with your profile and activity.
+<li><strong>Profile and social content.</strong> We store your display name, alias, bio, posts, comments, reactions, boops, friend requests and friends. For new uploads in the version with a photo safety check, we ask separately each time you save a photo. If you agree, our server sends the resized photo to OpenAI for automated moderation. We record the latest permission time and version and count attempts to prevent abuse. Only photos that pass are saved to private storage for you and your approved friends. You can decline and use the app without a photo. Earlier TestFlight versions used public photo links. During the transition, people with an older link may still be able to view that photo. You can remove it by editing your profile.
 </li>
 <li><strong>Contacts (optional).</strong> If you allow access, the app sends scrambled (hashed) versions of the email addresses and phone numbers in your contacts to our server to find people who already use the app. Contact names stay on your device. When you look up an email address or phone number directly, the app also sends a hashed version. We don’t save the hashes you submit for matching. To limit excessive searches, we keep a count of how many addresses and numbers your account checks and when the counting period began. Others can find you this way only if you turn on "Let contacts find me".
 </li>
@@ -42,7 +42,7 @@
 </li>
 <li>Resend: sending email, including verification codes and reports to our reviewer.
 </li>
-<li>OpenAI, only if you allow it: for AI-written tips, the name of your current cycle phase, and for suggestions with a friend (only if you both allowed it) both of your phases and how in sync you are. The launch version does not send profile pictures to OpenAI. Older TestFlight versions with AI photo styling send your picture to OpenAI only if you allow styling. We never send your name, email or account details with them, and OpenAI doesn't use what we send through its API to train its models.
+<li>OpenAI, only if you allow it: for AI-written tips, the name of your current cycle phase, and for suggestions with a friend (only if you both allowed it) both phases, the gap between your latest periods, the number of shared period days and your sync score. With separate permission, we send the photo you choose to OpenAI to check for inappropriate content. OpenAI may retain inputs for safety monitoring for up to 30 days by default, or longer for legal or safety reasons. Older TestFlight versions with AI photo styling send your picture to OpenAI only if you allow styling. We do not add your name, email, account details or cycle data to photo requests, and OpenAI doesn't use what we send through its API to train its models.
 </li>
 </ul></li>
 <li><strong>When required</strong>: to comply with the law, or to protect people's safety and the app.
